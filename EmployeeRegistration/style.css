@@ -10,7 +10,7 @@ body {
 
 .navbar {
     display: flex;
-    justify-content: space-between; 
+    justify-content: center; 
     align-items: center; 
     background-color: #222;
     padding: 1rem 2rem;
@@ -19,8 +19,8 @@ body {
 }
 
 .nav-links {
-    display: flex; 
-    list-style: none; 
+    display: flex;
+    list-style: none;
     gap: 1.5rem;
     color: white;
 }
